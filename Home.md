@@ -20,10 +20,10 @@ This site is devoted to development of a FHIR based laboratory test catalog usin
 
  - Generic high level overview
 
-![overview](http://wiki.hl7.org/index.php?title=File:MyOverviewCatalog.png)
+![overview](https://github.com/Healthedata1/fhirlabtestcatalog/blob/master/MyOverviewCatalog.png)
 - Lab test catalog overview (todo add profile for Q/QA)
 
-![lab overview](http://wiki.hl7.org/index.php?title=File:MyOverviewLabCatalog.png)
+![lab overview](https://github.com/Healthedata1/fhirlabtestcatalog/blob/master/MyOverviewLabCatalog.png)
 **Milestone**  -  to have the Logical model completed several examples catalog entries and the target structures identified ( profiles, new resources ) by end of Baltimore meeting.
 
 
