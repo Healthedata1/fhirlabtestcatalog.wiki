@@ -5,9 +5,9 @@ This site is devoted to development of a FHIR based laboratory test catalog usin
 
 [Draft Logical Model and EDOS,LCSD Mappings and initial FHIR mappings here](http://ig.fhir.me/Healthedata1/fhirlabtestcatalog)
 
-(The [CSV source file](https://github.com/Healthedata1/fhirlabtestcatalog/blob/master/outfile.csv) is here if you want to review and update -you can append column at the end but don't rearrange add or delete columns.)
+(A CSV source file is available if you want to review and update)
 
-[Zulip Chat] to discuss
+[Zulip Chat](https://chat.fhir.org/#narrow/stream/Catalogs) to discuss
 
 ##Approach and Overview:
  -   Overall Approach based on Grahame's [Explanation for creating and IG starting with a logical model]
